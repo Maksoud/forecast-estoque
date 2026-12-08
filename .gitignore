@@ -1,0 +1,16 @@
+# Dependências (só o SDK usado por scripts/gerar_explicacoes.js)
+node_modules/
+
+# Credenciais: nunca no Git
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

@@ -1,0 +1,23 @@
+{
+  "name": "forecast-estoque",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MVP de previsão de demanda e estoque com dados fictícios e explicação por IA conferida por código.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "gerar": "node scripts/gerar_dados.js",
+    "calcular": "node scripts/calcular_previsao.js",
+    "explicar": "node scripts/gerar_explicacoes.js",
+    "explicar:regras": "node scripts/gerar_explicacoes.js --sem-ia",
+    "dados": "npm run gerar && npm run calcular && npm run explicar:regras",
+    "test": "node --test",
+    "servir": "node scripts/servir.js"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^1.18.0"
+  }
+}

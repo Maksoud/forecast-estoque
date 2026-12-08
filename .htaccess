@@ -1,0 +1,23 @@
+# index.html primeiro (o servidor responde index.php antes por padrão)
+DirectoryIndex index.html
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# Dotfiles e dotdirs (.env, .git, .htaccess...), exceto .well-known
+RewriteRule (^|/)\.(?!well-known/) - [F,L]
+# Código de apoio que não faz parte do site
+RewriteRule (^|/)(scripts|tests|node_modules)(/|$) - [F,L,NC]
+RewriteRule (^|/)(package(-lock)?)\.json$ - [F,L,NC]
+RewriteRule \.(md|log|sh|lock)$ - [F,L,NC]
+</IfModule>
+
+<IfModule !mod_rewrite.c>
+    RedirectMatch 404 /\.(git|env)(/|$)
+    RedirectMatch 404 /(scripts|tests|node_modules)/
+</IfModule>
+
+# JSON de dados compactado na transferência
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE application/json text/javascript application/javascript text/css text/html
+</IfModule>

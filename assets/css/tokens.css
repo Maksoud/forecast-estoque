@@ -1,0 +1,58 @@
+/* Tokens visuais. Nenhuma cor ou tamanho é escrito direto nos componentes. */
+:root {
+  color-scheme: dark;
+
+  --bg: #0B0F17;
+  --surface: #121826;
+  --surface-2: #1A2233;
+  --border: #243047;
+  --text: #E6EAF2;
+  --text-muted: #8A96AD;
+  --text-faint: #7D89A1;
+
+  --brand: #60A5FA;
+  --brand-contrast: #06111F;
+  --brand-soft: rgba(96, 165, 250, .12);
+
+  /* Status: sempre com rótulo de texto, nunca só a cor */
+  --st-ruptura: #F87171;
+  --st-ruptura-bg: rgba(248, 113, 113, .14);
+  --st-atencao: #FBBF24;
+  --st-atencao-bg: rgba(251, 191, 36, .14);
+  --st-ok: #4ADE80;
+  --st-ok-bg: rgba(74, 222, 128, .12);
+  --st-excesso: #A78BFA;
+  --st-excesso-bg: rgba(167, 139, 250, .14);
+
+  /* Gráfico: par validado (dataviz) contra a superfície escura */
+  --chart-historico: #3AA0E0;
+  --chart-previsao: #D08E1F;
+  --chart-faixa: rgba(208, 142, 31, .18);
+  --chart-grade: #1F2939;
+  --chart-eixo: #7D89A1;
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", monospace;
+  --fs-display: 28px;
+  --fs-h1: 22px;
+  --fs-h2: 16px;
+  --fs-body: 14px;
+  --fs-label: 12px;
+  --fs-num: 13px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 14px;
+  --radius-full: 999px;
+
+  --topbar-h: 56px;
+  --largura-max: 1240px;
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sobre e dados · Forecast de Estoque</title>
+<meta name="description" content="Método de previsão, fórmulas, backtest, papel da IA e limitações do MVP Forecast de Estoque.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2360A5FA' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 20h18'/%3E%3Cpath d='M5 16l4-5 4 3 6-8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+<main>
+  <div class="texto-longo">
+    <h1>Sobre o projeto e os dados</h1>
+    <p class="muted" style="margin-top:8px">Um MVP aberto de previsão de demanda e estoque. A pergunta que ele responde: o que vai faltar, o que está sobrando e quanto comprar nos próximos 90 dias.</p>
+
+    <div class="painel" style="margin-top:24px">
+      <p><strong>Os dados são fictícios.</strong> A Distribuidora Horizonte não existe. Produtos, vendas, estoques, preços e fornecedores foram gerados por um script com semente fixa (<code>scripts/gerar_dados.js</code>). Nenhum dado real de loja, cliente ou fornecedor foi usado.</p>
+      <p style="margin:0"><strong>A previsão é uma estimativa, não uma garantia.</strong> Cada produto mostra o erro do método nos últimos 30 dias (MAPE) para indicar o quanto confiar no número.</p>
+    </div>
+
+    <h2>Regra principal: a IA não faz conta</h2>
+    <p>Todo número de previsão, média, cobertura e compra sai de código (<code>assets/js/calc/</code>), com o método escrito abaixo. A IA só reescreve a explicação em português simples usando esses números. Antes de um texto aparecer na tela, o código confere cada número citado: se algum não estiver no cálculo, o texto é recusado e a tela mostra uma explicação montada por regras.</p>
+    <ul>
+      <li>Os textos da IA são gerados uma vez, fora do site, pelo script <code>scripts/gerar_explicacoes.js</code>, e ficam salvos em <code>data/explicacoes.json</code>.</li>
+      <li>O site não chama nenhuma API: abre rápido, não tem custo por visita e não guarda nenhuma chave.</li>
+      <li>Cada explicação mostra quem a escreveu: “Texto escrito por IA” ou “Texto montado por regras”.</li>
+    </ul>
+
+    <h2>Dados simulados</h2>
+    <ul>
+      <li>30 produtos em 3 categorias (alimentos, limpeza e bebidas) e 365 dias de venda, de 09/12/2025 a 08/12/2026.</li>
+      <li>Cada venda diária = base do produto × tendência × sazonalidade do mês × dia da semana × pico de fim de mês × promoção, mais um ruído aleatório.</li>
+      <li>Bebidas sobem no verão e em dezembro; limpeza é quase estável; alimentos têm pico nos últimos 5 dias do mês.</li>
+      <li>2 promoções por mês, de 7 dias, com venda 1,8 vez maior, seguidas de 3 dias de venda um pouco menor. Há também 4 rupturas passadas (5 dias de venda zero).</li>
+      <li>A mesma semente gera sempre os mesmos arquivos; um teste automático confere isso.</li>
+    </ul>
+
+    <h2>Método de previsão</h2>
+    <p>Simples de propósito: dá para conferir cada passo na tela do produto.</p>
+    <p><strong>1. Sazonalidade por categoria.</strong> Um fator por mês, calculado com os 12 meses de histórico:</p>
+    <div class="formula">fator do mês = venda média por dia no mês ÷ venda média por dia nos 12 meses</div>
+    <p><strong>2. Nível e tendência sem sazonalidade.</strong> Nos últimos 90 dias, cada dia é dividido pelo fator do seu mês. Assim a sazonalidade não é contada duas vezes. Dias de promoção e de ruptura conhecidos ficam de fora, porque não representam a venda normal.</p>
+    <div class="formula">nível     = média da venda sem sazonalidade (90 dias)
+tendência = inclinação da regressão linear simples sobre esses dias</div>
+    <p><strong>3. Previsão de cada um dos próximos 90 dias.</strong></p>
+    <div class="formula">base do dia     = nível + tendência × distância até o centro da janela
+base limitada   = entre 0 e 2 × média dos 12 meses
+previsão do dia = base limitada × fator sazonal do mês previsto
+previsão diária = soma dos 90 dias ÷ 90 (1 casa decimal)</div>
+    <p><strong>4. Indicadores de estoque.</strong></p>
+    <div class="formula">cobertura (dias)  = estoque atual ÷ previsão diária, arredondada para baixo
+                    (previsão zero: "sem venda prevista", sem divisão)
+ponto de pedido   = previsão diária × lead time + estoque mínimo
+sugestão (90 d)   = previsão 90 dias + estoque mínimo − estoque atual,
+                    arredondada para cima em múltiplos de 10; zero se negativa</div>
+    <p>Status: <strong>Ruptura</strong> até 15 dias de cobertura, <strong>Atenção</strong> de 16 a 30, <strong>OK</strong> de 31 a 90 e <strong>Excesso</strong> acima de 90. O “valor parado em excesso” é o estoque dos itens em excesso a preço de custo.</p>
+    <p><strong>5. Faixa de incerteza (80%).</strong> A cada dia, previsão ± 1,28 × desvio padrão dos resíduos (a diferença entre a venda sem sazonalidade e a reta de tendência), ajustado pelo fator do mês. A faixa de 90 dias soma os limites diários, por isso é conservadora (larga).</p>
+
+    <h2>Backtest</h2>
+    <p>O método esconde os últimos 30 dias do histórico (inclusive dos fatores sazonais), prevê esses 30 dias e compara com o que foi vendido. O erro é medido em 3 blocos de 10 dias:</p>
+    <div class="formula">erro do bloco = |previsto − vendido| ÷ vendido
+MAPE          = média do erro dos 3 blocos
+MAPE médio    = média do MAPE dos 30 produtos</div>
+    <p>Exemplo: previsto 300 e vendido 270 → |300 − 270| ÷ 270 = 11,1%. O denominador é o que foi vendido, não o previsto (com o previsto daria 10%).</p>
+
+    <h2>Simulador</h2>
+    <p>Usa a mesma previsão diária do dashboard. A compra chega depois do lead time; se o estoque atual acabar antes, a venda desses dias é perdida. O simulador mostra nova cobertura, data estimada de ruptura, capital parado (sobra no fim do prazo × custo) e custo de faltar (unidades em falta × margem). Nada é salvo.</p>
+
+    <h2>Limitações</h2>
+    <ul>
+      <li>Com só 12 meses, cada fator sazonal se baseia em um único ano; a tendência do ano também fica um pouco misturada nos fatores.</li>
+      <li>A regressão linear projeta a tendência dos últimos 90 dias para os próximos 90; mudanças bruscas não são previstas. O teto de 2× a média de 12 meses evita exageros.</li>
+      <li>Promoções futuras não são previstas. Promoções e rupturas passadas só são reconhecidas porque estão registradas como eventos.</li>
+      <li>O backtest cobre só os últimos 30 dias: é uma amostra pequena. Produtos com MAPE alto merecem mais cuidado.</li>
+      <li>Não há estoque em trânsito, pedido mínimo do fornecedor, validade nem restrição de caixa.</li>
+      <li>Dados simulados se comportam melhor que dados reais: em uma loja real o erro tende a ser maior.</li>
+    </ul>
+
+    <h2>Código e dados</h2>
+    <ul>
+      <li>Repositório: <a href="https://github.com/Maksoud/forecast-estoque" target="_blank" rel="noopener">github.com/Maksoud/forecast-estoque</a></li>
+      <li>Gerador de dados: <a href="https://github.com/Maksoud/forecast-estoque/blob/main/scripts/gerar_dados.js" target="_blank" rel="noopener">scripts/gerar_dados.js</a> e <a href="https://github.com/Maksoud/forecast-estoque/blob/main/scripts/README.md" target="_blank" rel="noopener">explicação dos parâmetros</a></li>
+      <li>Método em detalhe: <a href="https://github.com/Maksoud/forecast-estoque/blob/main/docs/metodo.md" target="_blank" rel="noopener">docs/metodo.md</a></li>
+      <li>Dados brutos: <a href="data/produtos.json">produtos.json</a>, <a href="data/vendas_simuladas.json">vendas_simuladas.json</a>, <a href="data/previsao.json">previsao.json</a> e <a href="data/explicacoes.json">explicacoes.json</a></li>
+    </ul>
+  </div>
+</main>
+<script type="module">
+  import { montarLayout } from './assets/js/ui/comum.js';
+  montarLayout('sobre.html');
+</script>
+</body>
+</html>

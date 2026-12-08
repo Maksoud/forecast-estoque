@@ -1,0 +1,137 @@
+{
+  "_aviso": "DADOS FICTÍCIOS. Textos gerados por scripts/gerar_explicacoes.js a partir de data/previsao.json. Cada número foi conferido com o cálculo.",
+  "data_base": "2026-12-08",
+  "modelo": null,
+  "produtos": {
+    "ALI-001": {
+      "fonte": "regras",
+      "texto": "A venda média foi de 19,7 unidades por dia nos últimos 90 dias e de 21,3 nos últimos 30. O principal motivo da previsão é a tendência: alta de 13,3% em 90 dias, já sem o efeito do mês. A previsão para os próximos 90 dias é de 1.889 unidades (21,0 unidades por dia), numa faixa estimada de 1.260 a 2.519 unidades. Com 850 unidades em estoque, a cobertura é de 40 dias. O ponto de pedido é 257 unidades, e a sugestão é comprar 1.150 unidades (R$ 25.185,00 a preço de custo). Nos últimos 30 dias, este método errou em média 9,4% para este produto; trate o número como estimativa."
+    },
+    "ALI-002": {
+      "fonte": "regras",
+      "texto": "A venda média foi de 16,6 unidades por dia nos últimos 90 dias e de 17,1 nos últimos 30. O principal motivo da previsão é a tendência: alta de 10,7% em 90 dias, já sem o efeito do mês. A previsão para os próximos 90 dias é de 1.554 unidades (17,3 unidades por dia), numa faixa estimada de 1.012 a 2.096 unidades. Com 190 unidades em estoque, a cobertura é de 10 dias. O ponto de pedido é 212 unidades e o estoque já está abaixo dele, e a sugestão é comprar 1.460 unidades (R$ 22.484,00 a preço de custo). Nos últimos 30 dias, este método errou em média 11,1% para este produto; trate o número como estimativa."
+    },
+    "ALI-003": {
+      "fonte": "regras",
+      "texto": "A venda média foi de 24,0 unidades por dia nos últimos 90 dias e de 25,9 nos últimos 30. O principal motivo da previsão é a tendência: alta de 17,1% em 90 dias, já sem o efeito do mês. A previsão para os próximos 90 dias é de 2.371 unidades (26,3 unidades por dia), numa faixa estimada de 1.581 a 3.162 unidades. Com 650 unidades em estoque, a cobertura é de 24 dias. O ponto de pedido é 262 unidades, e a sugestão é comprar 1.860 unidades (R$ 6.696,00 a preço de custo). Nos últimos 30 dias, este método errou em média 7,5% para este produto; trate o número como estimativa."
+    },
+    "ALI-004": {
+      "fonte": "regras",
+      "texto": "A venda está estável: 15,8 unidades por dia nos últimos 90 dias e 16,0 nos últimos 30. A previsão para os próximos 90 dias é de 1.288 unidades (14,3 unidades por dia), numa faixa estimada de 795 a 1.782 unidades. Com 960 unidades em estoque, a cobertura é de 67 dias. O ponto de pedido é 166 unidades, e a sugestão é comprar 410 unidades (R$ 2.501,00 a preço de custo). Nos últimos 30 dias, este método errou em média 8,0% para este produto; trate o número como estimativa."
+    },
+    "ALI-005": {
+      "fonte": "regras",
+      "texto": "A venda está estável: 40,8 unidades por dia nos últimos 90 dias e 41,0 nos últimos 30. A previsão para os próximos 90 dias é de 3.589 unidades (39,9 unidades por dia), numa faixa estimada de 2.228 a 4.950 unidades. Com 330 unidades em estoque, a cobertura é de 8 dias. O ponto de pedido é 330 unidades e o estoque já está abaixo dele, e a sugestão é comprar 3.470 unidades (R$ 14.574,00 a preço de custo). Nos últimos 30 dias, este método errou em média 14,4% para este produto; trate o número como estimativa."
+    },
+    "ALI-006": {
+      "fonte": "regras",
+      "texto": "A venda está estável: 15,0 unidades por dia nos últimos 90 dias e 15,0 nos últimos 30. A previsão para os próximos 90 dias é de 1.236 unidades (13,7 unidades por dia), numa faixa estimada de 760 a 1.712 unidades. Com 1.800 unidades em estoque, a cobertura é de 131 dias. Não há compra sugerida: o estoque já cobre a previsão de 90 dias mais o estoque mínimo, e vale R$ 12.240,00 a preço de custo. Nos últimos 30 dias, este método errou em média 7,5% para este produto; trate o número como estimativa."
+    },
+    "ALI-007": {
+      "fonte": "regras",
+      "texto": "A venda média foi de 21,5 unidades por dia nos últimos 90 dias e de 22,0 nos últimos 30. O principal motivo da previsão é a tendência: alta de 11,4% em 90 dias, já sem o efeito do mês. A previsão para os próximos 90 dias é de 1.945 unidades (21,6 unidades por dia), numa faixa estimada de 1.281 a 2.610 unidades. Com 770 unidades em estoque, a cobertura é de 35 dias. O ponto de pedido é 240 unidades, e a sugestão é comprar 1.290 unidades (R$ 5.031,00 a preço de custo). Nos últimos 30 dias, este método errou em média 9,5% para este produto; trate o número como estimativa."
+    },
+    "ALI-008": {
+      "fonte": "regras",
+      "texto": "A venda está estável: 8,0 unidades por dia nos últimos 90 dias e 7,8 nos últimos 30. A previsão para os próximos 90 dias é de 667 unidades (7,4 unidades por dia), numa faixa estimada de 400 a 933 unidades. Com 1.180 unidades em estoque, a cobertura é de 159 dias. Não há compra sugerida: o estoque já cobre a previsão de 90 dias mais o estoque mínimo, e vale R$ 5.192,00 a preço de custo. Nos últimos 30 dias, este método errou em média 6,3% para este produto; trate o número como estimativa."
+    },
+    "ALI-009": {
+      "fonte": "regras",
+      "texto": "A venda está estável: 25,9 unidades por dia nos últimos 90 dias e 26,8 nos últimos 30. A previsão para os próximos 90 dias é de 2.289 unidades (25,4 unidades por dia), numa faixa estimada de 1.410 a 3.167 unidades. Com 480 unidades em estoque, a cobertura é de 18 dias. O ponto de pedido é 257 unidades, e a sugestão é comprar 1.940 unidades (R$ 4.462,00 a preço de custo). Nos últimos 30 dias, este método errou em média 5,1% para este produto; trate o número como estimativa."
+    },
+    "ALI-010": {
+      "fonte": "regras",
+      "texto": "A venda está estável: 30,6 unidades por dia nos últimos 90 dias e 31,7 nos últimos 30. A previsão para os próximos 90 dias é de 2.755 unidades (30,6 unidades por dia), numa faixa estimada de 1.784 a 3.726 unidades. Com 890 unidades em estoque, a cobertura é de 29 dias. O ponto de pedido é 344 unidades, e a sugestão é comprar 2.030 unidades (R$ 4.263,00 a preço de custo). Nos últimos 30 dias, este método errou em média 6,7% para este produto; trate o número como estimativa."
+    },
+    "BEB-001": {
+      "fonte": "regras",
+      "texto": "A venda média foi de 36,6 unidades por dia nos últimos 90 dias. O principal motivo da previsão é a sazonalidade: os meses previstos vendem 10,9% a mais que os últimos 90 dias nesta categoria. A previsão para os próximos 90 dias é de 3.696 unidades (41,1 unidades por dia), numa faixa estimada de 2.211 a 5.181 unidades. Com 360 unidades em estoque, a cobertura é de 8 dias. O ponto de pedido é 365 unidades e o estoque já está abaixo dele, e a sugestão é comprar 3.540 unidades (R$ 22.302,00 a preço de custo). Nos últimos 30 dias, este método errou em média 6,8% para este produto; trate o número como estimativa."
+    },
+    "BEB-002": {
+      "fonte": "regras",
+      "texto": "A venda média foi de 60,7 unidades por dia nos últimos 90 dias. O principal motivo da previsão é a sazonalidade: os meses previstos vendem 10,9% a mais que os últimos 90 dias nesta categoria. A previsão para os próximos 90 dias é de 6.314 unidades (70,2 unidades por dia), numa faixa estimada de 4.128 a 8.500 unidades. Com 420 unidades em estoque, a cobertura é de 5 dias. O ponto de pedido é 561 unidades e o estoque já está abaixo dele, e a sugestão é comprar 6.250 unidades (R$ 10.000,00 a preço de custo). Nos últimos 30 dias, este método errou em média 11,3% para este produto; trate o número como estimativa."
+    },
+    "BEB-003": {
+      "fonte": "regras",
+      "texto": "A venda média foi de 10,2 unidades por dia nos últimos 90 dias. O principal motivo da previsão é a sazonalidade: os meses previstos vendem 10,9% a mais que os últimos 90 dias nesta categoria. A previsão para os próximos 90 dias é de 968 unidades (10,8 unidades por dia), numa faixa estimada de 543 a 1.393 unidades. Com 450 unidades em estoque, a cobertura é de 41 dias. O ponto de pedido é 147 unidades, e a sugestão é comprar 580 unidades (R$ 4.582,00 a preço de custo). Nos últimos 30 dias, este método errou em média 5,7% para este produto; trate o número como estimativa."
+    },
+    "BEB-004": {
+      "fonte": "regras",
+      "texto": "A venda média foi de 73,9 unidades por dia nos últimos 90 dias e de 94,9 nos últimos 30. O principal motivo da previsão é a tendência: alta de 19,3% em 90 dias, já sem o efeito do mês. A previsão para os próximos 90 dias é de 8.158 unidades (90,6 unidades por dia), numa faixa estimada de 5.702 a 10.613 unidades. Com 1.330 unidades em estoque, a cobertura é de 14 dias. O ponto de pedido é 923 unidades, e a sugestão é comprar 7.300 unidades (R$ 21.170,00 a preço de custo). Nos últimos 30 dias, este método errou em média 18,9% para este produto; trate o número como estimativa."
+    },
+    "BEB-005": {
+      "fonte": "regras",
+      "texto": "A venda média foi de 24,4 unidades por dia nos últimos 90 dias. O principal motivo da previsão é a sazonalidade: os meses previstos vendem 10,9% a mais que os últimos 90 dias nesta categoria. A previsão para os próximos 90 dias é de 2.530 unidades (28,1 unidades por dia), numa faixa estimada de 1.592 a 3.468 unidades. Com 660 unidades em estoque, a cobertura é de 23 dias. O ponto de pedido é 253 unidades, e a sugestão é comprar 2.010 unidades (R$ 11.658,00 a preço de custo). Nos últimos 30 dias, este método errou em média 12,2% para este produto; trate o número como estimativa."
+    },
+    "BEB-006": {
+      "fonte": "regras",
+      "texto": "A venda média foi de 9,2 unidades por dia nos últimos 90 dias. O principal motivo da previsão é a sazonalidade: os meses previstos vendem 10,9% a mais que os últimos 90 dias nesta categoria. A previsão para os próximos 90 dias é de 949 unidades (10,5 unidades por dia), numa faixa estimada de 599 a 1.299 unidades. Com 330 unidades em estoque, a cobertura é de 31 dias. O ponto de pedido é 124 unidades, e a sugestão é comprar 670 unidades (R$ 3.283,00 a preço de custo). Nos últimos 30 dias, este método errou em média 14,0% para este produto; trate o número como estimativa."
+    },
+    "BEB-007": {
+      "fonte": "regras",
+      "texto": "A venda média foi de 14,0 unidades por dia nos últimos 90 dias e de 16,1 nos últimos 30. O principal motivo da previsão é a tendência: alta de 17,2% em 90 dias, já sem o efeito do mês. A previsão para os próximos 90 dias é de 1.539 unidades (17,1 unidades por dia), numa faixa estimada de 1.049 a 2.029 unidades. Com 160 unidades em estoque, a cobertura é de 9 dias. O ponto de pedido é 183 unidades e o estoque já está abaixo dele, e a sugestão é comprar 1.460 unidades (R$ 7.884,00 a preço de custo). Nos últimos 30 dias, este método errou em média 17,5% para este produto; trate o número como estimativa."
+    },
+    "BEB-008": {
+      "fonte": "regras",
+      "texto": "A venda média foi de 8,4 unidades por dia nos últimos 90 dias e de 10,1 nos últimos 30. O principal motivo da previsão é a tendência: alta de 27,7% em 90 dias, já sem o efeito do mês. A previsão para os próximos 90 dias é de 1.060 unidades (11,8 unidades por dia), numa faixa estimada de 699 a 1.421 unidades. Com 960 unidades em estoque, a cobertura é de 81 dias. O ponto de pedido é 145 unidades, e a sugestão é comprar 150 unidades (R$ 990,00 a preço de custo). Nos últimos 30 dias, este método errou em média 5,9% para este produto; trate o número como estimativa."
+    },
+    "BEB-009": {
+      "fonte": "regras",
+      "texto": "A venda média foi de 17,9 unidades por dia nos últimos 90 dias. O principal motivo da previsão é a sazonalidade: os meses previstos vendem 10,9% a mais que os últimos 90 dias nesta categoria. A previsão para os próximos 90 dias é de 1.541 unidades (17,1 unidades por dia), numa faixa estimada de 792 a 2.290 unidades. Com 970 unidades em estoque, a cobertura é de 56 dias. O ponto de pedido é 203 unidades, e a sugestão é comprar 680 unidades (R$ 1.224,00 a preço de custo). Nos últimos 30 dias, este método errou em média 20,4% para este produto; trate o número como estimativa."
+    },
+    "BEB-010": {
+      "fonte": "regras",
+      "texto": "A venda média foi de 11,7 unidades por dia nos últimos 90 dias. O principal motivo da previsão é a sazonalidade: os meses previstos vendem 10,9% a mais que os últimos 90 dias nesta categoria. A previsão para os próximos 90 dias é de 1.174 unidades (13,0 unidades por dia), numa faixa estimada de 686 a 1.662 unidades. Com 2.240 unidades em estoque, a cobertura é de 172 dias. Não há compra sugerida: o estoque já cobre a previsão de 90 dias mais o estoque mínimo, e vale R$ 7.616,00 a preço de custo. Nos últimos 30 dias, este método errou em média 9,7% para este produto; trate o número como estimativa."
+    },
+    "LIM-001": {
+      "fonte": "regras",
+      "texto": "A venda está estável: 26,9 unidades por dia nos últimos 90 dias e 27,1 nos últimos 30. A previsão para os próximos 90 dias é de 2.439 unidades (27,1 unidades por dia), numa faixa estimada de 1.697 a 3.180 unidades. Com 1.220 unidades em estoque, a cobertura é de 45 dias. O ponto de pedido é 303 unidades, e a sugestão é comprar 1.360 unidades (R$ 2.584,00 a preço de custo). Nos últimos 30 dias, este método errou em média 4,1% para este produto; trate o número como estimativa."
+    },
+    "LIM-002": {
+      "fonte": "regras",
+      "texto": "A venda está estável: 10,1 unidades por dia nos últimos 90 dias e 10,2 nos últimos 30. A previsão para os próximos 90 dias é de 914 unidades (10,2 unidades por dia), numa faixa estimada de 630 a 1.198 unidades. Com 710 unidades em estoque, a cobertura é de 69 dias. O ponto de pedido é 142 unidades, e a sugestão é comprar 260 unidades (R$ 2.912,00 a preço de custo). Nos últimos 30 dias, este método errou em média 7,0% para este produto; trate o número como estimativa."
+    },
+    "LIM-003": {
+      "fonte": "regras",
+      "texto": "A venda está estável: 16,3 unidades por dia nos últimos 90 dias e 16,2 nos últimos 30. A previsão para os próximos 90 dias é de 1.416 unidades (15,7 unidades por dia), numa faixa estimada de 983 a 1.849 unidades. Com 210 unidades em estoque, a cobertura é de 13 dias. O ponto de pedido é 159 unidades, e a sugestão é comprar 1.290 unidades (R$ 3.354,00 a preço de custo). Nos últimos 30 dias, este método errou em média 7,9% para este produto; trate o número como estimativa."
+    },
+    "LIM-004": {
+      "fonte": "regras",
+      "texto": "A venda está estável: 6,2 unidades por dia nos últimos 90 dias e 6,1 nos últimos 30. A previsão para os próximos 90 dias é de 521 unidades (5,8 unidades por dia), numa faixa estimada de 346 a 695 unidades. Com 670 unidades em estoque, a cobertura é de 115 dias. Não há compra sugerida: o estoque já cobre a previsão de 90 dias mais o estoque mínimo, e vale R$ 6.231,00 a preço de custo. Nos últimos 30 dias, este método errou em média 5,4% para este produto; trate o número como estimativa."
+    },
+    "LIM-005": {
+      "fonte": "regras",
+      "texto": "A venda está estável: 10,0 unidades por dia nos últimos 90 dias e 9,9 nos últimos 30. A previsão para os próximos 90 dias é de 901 unidades (10,0 unidades por dia), numa faixa estimada de 627 a 1.176 unidades. Com 200 unidades em estoque, a cobertura é de 20 dias. O ponto de pedido é 120 unidades, e a sugestão é comprar 760 unidades (R$ 4.864,00 a preço de custo). Nos últimos 30 dias, este método errou em média 3,0% para este produto; trate o número como estimativa."
+    },
+    "LIM-006": {
+      "fonte": "regras",
+      "texto": "A venda está estável: 12,8 unidades por dia nos últimos 90 dias e 11,8 nos últimos 30. A previsão para os próximos 90 dias é de 1.047 unidades (11,6 unidades por dia), numa faixa estimada de 713 a 1.380 unidades. Com 2.350 unidades em estoque, a cobertura é de 202 dias. Não há compra sugerida: o estoque já cobre a previsão de 90 dias mais o estoque mínimo, e vale R$ 6.580,00 a preço de custo. Nos últimos 30 dias, este método errou em média 4,9% para este produto; trate o número como estimativa."
+    },
+    "LIM-007": {
+      "fonte": "regras",
+      "texto": "Houve promoção nos últimos 30 dias, e a venda média recente ficou em 17,2 unidades por dia, contra 15,5 em 90 dias. A previsão usa a janela de 90 dias para não exagerar o efeito da promoção. A previsão para os próximos 90 dias é de 1.236 unidades (13,7 unidades por dia), numa faixa estimada de 832 a 1.639 unidades. Com 570 unidades em estoque, a cobertura é de 41 dias. O ponto de pedido é 200 unidades, e a sugestão é comprar 760 unidades (R$ 11.020,00 a preço de custo). Nos últimos 30 dias, este método errou em média 19,2% para este produto; trate o número como estimativa."
+    },
+    "LIM-008": {
+      "fonte": "regras",
+      "texto": "A venda está estável: 3,9 unidades por dia nos últimos 90 dias e 3,8 nos últimos 30. A previsão para os próximos 90 dias é de 320 unidades (3,6 unidades por dia), numa faixa estimada de 207 a 432 unidades. Com 530 unidades em estoque, a cobertura é de 147 dias. Não há compra sugerida: o estoque já cobre a previsão de 90 dias mais o estoque mínimo, e vale R$ 3.763,00 a preço de custo. Nos últimos 30 dias, este método errou em média 5,0% para este produto; trate o número como estimativa."
+    },
+    "LIM-009": {
+      "fonte": "regras",
+      "texto": "A venda está estável: 12,0 unidades por dia nos últimos 90 dias e 11,9 nos últimos 30. A previsão para os próximos 90 dias é de 1.035 unidades (11,5 unidades por dia), numa faixa estimada de 696 a 1.375 unidades. Com 140 unidades em estoque, a cobertura é de 12 dias. O ponto de pedido é 129 unidades, e a sugestão é comprar 960 unidades (R$ 3.552,00 a preço de custo). Nos últimos 30 dias, este método errou em média 4,5% para este produto; trate o número como estimativa."
+    },
+    "LIM-010": {
+      "fonte": "regras",
+      "texto": "A venda está estável: 11,6 unidades por dia nos últimos 90 dias e 11,6 nos últimos 30. A previsão para os próximos 90 dias é de 1.042 unidades (11,6 unidades por dia), numa faixa estimada de 723 a 1.361 unidades. Com 640 unidades em estoque, a cobertura é de 55 dias. O ponto de pedido é 142 unidades, e a sugestão é comprar 470 unidades (R$ 2.444,00 a preço de custo). Nos últimos 30 dias, este método errou em média 7,9% para este produto; trate o número como estimativa."
+    }
+  },
+  "resumo_urgentes": {
+    "fonte": "regras",
+    "linhas": [
+      "Água mineral 1,5L: 5 dias de cobertura, sazonalidade: meses previstos vendem 10,9% a mais; sugestão de 6.250 unidades (R$ 10.000,00).",
+      "Leite integral 1L: 8 dias de cobertura, venda estável, estoque baixo; sugestão de 3.470 unidades (R$ 14.574,00).",
+      "Refrigerante cola 2L: 8 dias de cobertura, sazonalidade: meses previstos vendem 10,9% a mais; sugestão de 3.540 unidades (R$ 22.302,00).",
+      "Energético 250ml: 9 dias de cobertura, tendência de alta de 17,2%; sugestão de 1.460 unidades (R$ 7.884,00).",
+      "Café 500g: 10 dias de cobertura, tendência de alta de 10,7%; sugestão de 1.460 unidades (R$ 22.484,00)."
+    ]
+  }
+}
